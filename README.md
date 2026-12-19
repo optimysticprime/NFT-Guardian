@@ -6,6 +6,15 @@ A non-custodial NFT protection and marketplace-independent offer management util
 
 > Digital ownership should include the freedom to decide what is not for sale, what is worth considering, and what offers deserve your attention.
 
+## Contributors
+
+- Optimystic Prime (Amanda N.C. Jones) — founder and proposal originator.
+- LadyK — community proposal contributor.
+- Melissa — community proposal contributor.
+- Keda — community proposal contributor.
+
+Contributor recognition does not imply authorship of specific code, formal endorsement, or repository write access.
+
 ## Planned scope
 
 - Universal NFT purchase offer inbox.
@@ -18,7 +27,7 @@ No custody, automatic sales, transfers or burns. Local preferences are not ledge
 
 ## Status
 
-Documentation-stage independent initiative. No application, deployment, Xaman approval or adopted amendment. Marketplace refusal behavior requires verification. No diversion of WHD launch resources.
+Independent initiative with a deployed read-only prototype on a development branch. Xaman wallet verification is required for the next dashboard revision; not yet implemented. No Xaman approval or adopted amendment. Marketplace refusal behavior requires verification. No diversion of WHD launch resources.
 
 ## Licence
 
