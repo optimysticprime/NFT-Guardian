@@ -27,8 +27,8 @@ No custody, automatic sales, transfers or burns. Local preferences are not ledge
 
 ## Status
 
-Independent initiative with a deployed read-only prototype on a development branch. Xaman wallet verification is required for the next dashboard revision; not yet implemented. No Xaman approval or adopted amendment. Marketplace refusal behavior requires verification. No diversion of WHD launch resources.
+Independent initiative with a deployed read-only prototype on a development branch. Xaman and Joey Wallet ownership verification are required for the next dashboard revision; not yet implemented. Anonymous real-wallet scanning must be removed. No Xaman approval or adopted amendment. Marketplace refusal behavior requires verification. No diversion of WHD launch resources.
 
 ## Licence
 
-MIT. Community contributions welcome.
+MIT. Community contributions welcome. See [Roadmap](ROADMAP.md) for the rationale behind public GitHub and MIT, and the three independent workstreams.
