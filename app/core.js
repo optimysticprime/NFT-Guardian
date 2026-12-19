@@ -1,0 +1,7 @@
+export const MAX_NFTS=100;
+export const MAX_OFFERS=200;
+export function drops(value){if(typeof value!=='string'||!/^\d+(?:\.\d{1,6})?$/.test(value)||value.length>25)return null;const [a,b='']=value.split('.');return BigInt(a)*1000000n+BigInt(b.padEnd(6,'0'));}
+export function classify(offer,pref){if(pref.mode==='never')return 'Flagged: Never Sell';if(pref.mode==='minimum'){const min=drops(pref.minimum);if(min===null)return 'Review: invalid minimum';if(typeof offer.amount!=='string'||!/^\d+$/.test(offer.amount))return 'Review: non-XRP offer';return BigInt(offer.amount)<min?'Flagged: below minimum':'For consideration';}return 'For consideration';}
+export function amountText(amount){if(typeof amount==='string'&&/^\d+$/.test(amount)){const n=BigInt(amount);return (n/1000000n).toString()+'.'+(n%1000000n).toString().padStart(6,'0')+' XRP';}return amount&&typeof amount==='object'?String(amount.value)+' '+String(amount.currency)+' (issuer '+String(amount.issuer)+')':'Unknown amount';}
+export function eligibility(offer,account,closeTime){if(offer.owner===account||offer.destination===account)return 'Potentially cancellable by this account';if(Number.isSafeInteger(offer.expiration)&&Number.isSafeInteger(closeTime)&&offer.expiration<=closeTime)return 'Expired at snapshot; potentially cancellable';return 'No demonstrated cancellation authority';}
+export function validAddress(a){return /^r[1-9A-HJ-NP-Za-km-z]{24,34}$/.test(a);}
