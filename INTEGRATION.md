@@ -5,7 +5,7 @@ Founder: Optimystic Prime (Amanda N.C. Jones), Wandering Footprint.
 ## Hosted WHD beta
 - INFO tile with approved NFT Guardian artwork featuring Remember Remember NFT.
 - Registered signed-in WHD members only; no paid membership required. Public source and amendment remain MIT/public.
-- Reuse existing WHD auth; enforce server-side access to hosted functionality; direct URL and expired sessions must fail closed. No tokens in URLs or new credentials. Do not expose an unprotected static deployment as the member beta.
+- Founder superseding decision: gate only the WHD INFO launch button with existing WHD authentication. Signed-out visitors see create-account/sign-in prompt; signed-in members open standalone Guardian. Direct standalone URLs remain public/shareable by design. No auth integration, shared database, tokens in URLs or new credentials.
 - Remove only Blue Umbrella Academy and Optimystic Market shortcuts beneath wheel; preserve INFO access and functionality. WHD frontend draft PR #88.
 
 ## Xaman
