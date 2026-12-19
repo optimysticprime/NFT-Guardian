@@ -4,6 +4,15 @@
 
 Status: initial community discussion draft; not submitted, accepted or implemented.
 
+## Contributors
+
+- Optimystic Prime (Amanda N.C. Jones) — founder and proposal originator.
+- LadyK — community proposal contributor.
+- Melissa — community proposal contributor.
+- Keda — community proposal contributor.
+
+Contributor recognition does not imply authorship of specific code, formal endorsement, or repository write access.
+
 ## Motivation
 NFT owners should be able to refuse unwanted purchase offers regardless of marketplace, or consider exceptional offers without listing their assets for sale.
 
