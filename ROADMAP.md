@@ -11,10 +11,8 @@ Founder: Optimystic Prime. Community contributors: DipAToe Melissa Ryan, Keda an
 - Seek independent review, upstream acceptance, release and validator voting. No guarantee of activation.
 
 ## B — Per-NFT opt-out from incoming purchase offers (exploratory, deferred implementation)
-Open a separate idea discussion. Preserve default behavior; investigate whether granular opt-out is justified given existing account-wide Flag 12 protection, ledger state and processing costs. No implementation commitment. Do not couple to A.
+[Research notes and proposed discussion](AMENDMENT-2-RESEARCH.md) are documented. Evaluate the practical need, existing Flag 12 protection and technical costs before opening a separate XRPL Standards discussion. Amendment 1 is the current priority.
 
 ## C — Native wallet/platform adoption (future)
 Discuss integration with wallet and marketplace developers; adoption of new protocol permissions depends on potential activation. Existing Flag 12 education can proceed independently.
 
-## Scope boundaries
-Public MIT research repository; independent Guardian application development is separate. Previously published MIT material retains its licence. No WHD production changes. No implementation, approval or activation claims without evidence.
