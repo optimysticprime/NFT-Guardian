@@ -1,34 +1,32 @@
-# NFT Guardian
+# XRPL NFT Owner Rights
 
-A non-custodial NFT protection and marketplace-independent offer management utility for the XRP Ledger.
+A public XRP Ledger amendment research initiative founded by Optimystic Prime (Amanda N. C. Jones) — Wandering Footprint.
 
-**A Wandering Footprint initiative founded by Optimystic Prime (Amanda N.C. Jones).**
-
-> Digital ownership should include the freedom to decide what is not for sale, what is worth considering, and what offers deserve your attention.
-
-## Contributors
-
-- Optimystic Prime (Amanda N.C. Jones) — founder and proposal originator.
-- LadyK — community proposal contributor.
-- Melissa — community proposal contributor.
+## Community contributors
+- Optimystic Prime (Amanda N. C. Jones) — founder and proposal originator.
+- DipAToe Melissa Ryan — community proposal contributor.
 - Keda — community proposal contributor.
+- LadyK — community proposal contributor.
 
-Contributor recognition does not imply authorship of specific code, formal endorsement, or repository write access.
+Contributor recognition does not imply authorship of specific code, formal endorsement or repository write access.
 
-## Planned scope
+## Active mission: owner-controlled NFT buy offer cancellation
 
-- Universal NFT purchase offer inbox.
-- Per-NFT Never Sell and private minimum-offer preferences, without listing an NFT for sale.
-- Flag and dismiss unwanted offers locally; bulk cancel only ledger-authorized offers with explicit wallet consent.
-- Standalone web app and eventual Xaman xApp.
-- Public XRPL proposal for owner-authorized refusal and optional per-NFT offer restrictions.
+[XRPL Standards discussion #812 — Amendment Idea: Owner-Controlled NFT Buy Offer Cancellation](https://github.com/XRPLF/XRPL-Standards/discussions/812), published December 20, 2026 in XLS Ideas (pre standard proposal). This is a discussion number, not an assigned XLS number.
 
-No custody, automatic sales, transfers or burns. Local preferences are not ledger locks. Core access without WHD membership; free core protection is proposed.
+Extend existing NFTokenCancelOffer permissions to the current NFT owner for incoming buy offers, preserving existing permissions and transaction functionality. Three motivations: digital asset sovereignty and owner autonomy, ledger hygiene, and platform interoperability. No new persistent ledger objects are intended; ownership verification costs and security implications require evaluation.
 
-## Status
+LadyK reported that an NFT owner could not cancel an offer through XRPL Services but cancellation through an NFT platform succeeded on-ledger. Subsequent investigation identified the platform account as Destination. Contributor-verified; independent transaction evidence remains pending. Platform identity is intentionally omitted from public documentation.
 
-Independent initiative with a deployed read-only prototype on a development branch. Xaman and Joey Wallet ownership verification are required for the next dashboard revision; not yet implemented. Anonymous real-wallet scanning must be removed. No Xaman approval or adopted amendment. Marketplace refusal behavior requires verification. No diversion of WHD launch resources.
+## Separate exploratory idea
+Per-NFT opt-out from new incoming buy offers, with existing default offer behavior preserved. Separate discussion planned; implementation deferred pending evaluation of ledger state, processing overhead and existing account-wide Flag 12 protection.
 
-## Licence
+## Related research
+- [XLS-29d — Mark an NFT as for sale (#75)](https://github.com/XRPLF/XRPL-Standards/discussions/75)
+- [NFToken Collection Offers (#584)](https://github.com/XRPLF/XRPL-Standards/discussions/584)
+- [Selective Blocking of NFT Offers (#674)](https://github.com/XRPLF/XRPL-Standards/discussions/674)
 
-MIT. Community contributions welcome. See [Roadmap](ROADMAP.md) for the rationale behind public GitHub and MIT, and the three independent workstreams.
+## Repository scope and licence
+Public amendment research and development under MIT. NFT Guardian application development is maintained separately; this initiative does not depend on that product. Previously published MIT material retains its licence. See [Roadmap](ROADMAP.md).
+
+No assigned XLS number, core implementation, validator approval or activation is claimed.
